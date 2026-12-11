@@ -1,0 +1,48 @@
+[
+  {
+    "timestamp": "2026-12-11T08:49:17.150406+00:00",
+    "event_id": "evt_101",
+    "level": "WARN",
+    "status": "RETRY",
+    "attempt": 1,
+    "detail": "Mock connector attempt 1/3 failed: Mock calendar service timed out (simulated)"
+  },
+  {
+    "timestamp": "2026-12-11T08:49:17.650957+00:00",
+    "event_id": "evt_101",
+    "level": "INFO",
+    "status": "SAVED_TO_MOCK_CALENDAR",
+    "attempt": 2,
+    "calendar_id": "cal_rec_001"
+  },
+  {
+    "timestamp": "2026-12-11T08:49:17.651134+00:00",
+    "event_id": "evt_102",
+    "level": "WARN",
+    "status": "REJECTED: status is 'draft' (must be 'approved')",
+    "payload": {
+      "event_id": "evt_102",
+      "draft_id": "drf_10",
+      "title": "Quick Note on Batch Size",
+      "status": "draft",
+      "publish_date": "",
+      "channel": "X",
+      "api_token": "***REDACTED***"
+    }
+  },
+  {
+    "timestamp": "2026-12-11T08:49:17.651184+00:00",
+    "event_id": "evt_101",
+    "level": "INFO",
+    "status": "DUPLICATE_IGNORED: evt_101 already processed",
+    "payload": {
+      "event_id": "evt_101",
+      "draft_id": "drf_09",
+      "title": "5 Tips for GPU Training",
+      "status": "approved",
+      "publish_date": "2026-12-15",
+      "channel": "LinkedIn",
+      "api_token": "***REDACTED***"
+    }
+  }
+]
